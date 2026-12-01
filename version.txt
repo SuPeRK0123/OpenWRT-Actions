@@ -1,1 +1,1 @@
-https://api.github.com/repos/openwrt/openwrt/releases/416165531
+v25.12.6
